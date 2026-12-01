@@ -1,30 +1,28 @@
 :tocdepth: -1
 
-|title|
-=======
-
-.. |title| replace:: diffpy.diffchooser package
+diffpy.diffchooser package
+==========================
 
 .. automodule:: diffpy.diffchooser
     :members:
     :undoc-members:
     :show-inheritance:
 
-Subpackages
------------
-
-.. toctree::
-   diffpy.diffchooser.example_package
-
 Submodules
 ----------
 
-|module|
---------
+diffpy.diffchooser.functions module
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. |module| replace:: diffpy.diffchooser.example_submodule module
+.. automodule:: diffpy.diffchooser.functions
+    :members:
+    :undoc-members:
+    :show-inheritance:
 
-.. automodule:: diffpy.diffchooser.example_submodule
+diffpy.diffchooser.diffchooser_app module
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. automodule:: diffpy.diffchooser.diffchooser_app
     :members:
     :undoc-members:
     :show-inheritance:
