@@ -135,3 +135,13 @@ Acknowledgements
 ----------------
 
 ``diffpy.diffchooser`` is built and maintained with `scikit-package <https://scikit-package.github.io/scikit-package/>`_.
+
+Label storage
+-------------
+
+Use ``diffpy.diffchooser.labels.LabelStore(path)`` to append schema-1
+records to a UTF-8 JSON Lines file. ``latest()`` returns the most
+recently appended record for each image ID, ``history(image_id)`` returns
+all revisions in append order, and ``query(**filters)`` searches current
+records by exact field value. Use ``make_image_id(master_file, frame_index)``
+to construct a stable image identifier.
